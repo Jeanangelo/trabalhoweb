@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    background-color: rgb(207, 196, 39);
+    color:rgb(250, 248, 232)
+    
+ }
+
+
+.container {
+    display: grid;
+}
+header {
+    grid-column-start: 1;
+    grid-column-end: 12;
+    background-color: #c4ba31;
+    
+}
+.menu {
+    position: sticky;
+    top: 0;        /* Onde ele deve "grudar" (no topo) */
+    z-index: 1000;  /* Mantém por cima do conteúdo */
+
+    background-color: rgb(206, 198, 129);
+    
+    grid-column-start: 6;
+    grid-column-end: 12;
+    justify-content: center;/*centraliza o menu*/
+    gap: 50px;/*https://nekocalc.com/px-to-rem-converter*/
+}
+
+.principal {
+   /* Faz o texto ocupar o centro de um grid de 12 colunas (da linha 3 até a 11) */
+    grid-column: 3 / 11; 
+    
+    /* Largura e espaçamento */
+    max-width: 700px; 
+    width: 100%; 
+    padding-left: 15px;
+    padding-right: 15px;
+    
+    /* Alinhamento */
+    text-align: justify;
+    margin: 0 auto; /* Centraliza o bloco se ele for menor que o espaço do grid */
+
+    font-size: 40px;
+    color: white;
+
+     /* Cor de fundo e Borda */
+    background-color: #d6d30a;          /* Cor de fundo (azul bem claro) */
+    border: 2px solid rgb(161, 152, 25); /* Espessura, estilo e cor da borda */
+    
+    /* Opcional: arredondar os cantos */
+    border-radius: 8px;
+
+
+
+
+}
+
+ul {
+    list-style-type: none;
+   
+}
+a,
+    a:link {
+    text-decoration: none;
+    padding: 8px 16px;
+    border: solid #6e6b50 1px;
+}
+
+li {
+    float: left;
+}
+
+a:hover {
+    background-color: #6e6b50;
+    color: rgb(255, 255, 255);
+}
+
+/* media query para dispositivos móveis */
+@media only screen and (max-width: 767px) {
+.wrapper {
+grid-column-start: 1;
+grid-column-end: 1;
+}
+.principal {
+    grid-column-start: 1;
+    grid-column-end: 1;
+    }
+}
+
+/*botao*/
+
+.botaotema {
+  /* Estilo do texto e tamanho */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: #ffffff;
+  width: 100px;
+  text-align:center;
+  justify-content: center;
+  
+  /* Espaçamento e formato */
+  padding: 1px;
+  border: none;
+  border-radius: 8px;
+  
+  /* Cores e Fundo */
+  background: linear-gradient(135deg, #cbc811 0%, #fcf825 100%);
+  box-shadow: 0 4px 15px rgba(248, 252, 37, 0.3);
+  
+  /* Interatividade */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.botaotema:hover {
+  transform: translateY(-2px); /* Move o botão levemente para cima */
+  box-shadow: 0 6px 20px rgba(252, 230, 37, 0.5); /* Intensifica a sombra */
+  filter: brightness(1.1); /* Dá um leve brilho */
+}
+
+/* Efeito ao clicar */
+.botaotema:active {
+  transform: translateY(1px); /* Move o botão para baixo, simulando o clique */
+  box-shadow: 0 2px 10px rgba(252, 230, 37, 0.3);
+}
+
+.botaotema2 {
+display: grid;
+  justify-content: end; /* Alinha o grid (e o botão) totalmente à direita */
+  width: 100%;          /* Garante que o container ocupe a largura total disponível */
+}

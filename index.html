@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="tema-link" rel="stylesheet" href="stilo1.css">
+       
+    <title>principal</title>
+
+</head>
+<body>
+    <header class="container">
+        <h1 style="text-align: center;">Bem vindo a Pagina de Jean Carlos Angelo Poso</h1>
+    <div class="botaotema2">
+        
+        <button id="btn-alterar-tema">Alternar Estilo</button>
+    </div>
+    </header>
+    <nav class="container menu">
+       <ul>
+            <li><a href="#Sobre">Sobre Mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul> 
+    </nav>        
+        <section class="principal">
+                <p id="Sobre">
+                <br><br>
+                <h1>Sobre Mim</h1>
+                Jean carlos angelo Poso
+                32 anos - Rua João Mantovani n 68 Vila Isabel Cerqueira César
+                
+
+                
+            
+            </p>
+            <p id="formacao">
+                <br><br>
+                <h1>Formação</h1>
+                FORMAÇÃO ACADÊMICA & PÓS-GRADUAÇÃO
+                Pós-Graduação em Estética Avançada 2022
+                Unisagrado — Bauru/SP
+                Bacharelado em Biomedicina 2017
+                Centro Universitário Sudoeste Paulista — Avaré/SP
+                Curso Técnico em Meio Ambiente 2013
+                Etec Prefeito José Esteves — Cerqueira César/SP
+                Curso Técnico em Informática 2011
+                Etec Professor Fausto Mazzola — Avaré/SP
+            </p>
+            <p id="portfolio">
+                <br><br>
+                <h1>Portfolio</h1>
+
+                Técnico de Laboratório Nov/2024 – Atual
+                Santa Casa de Misericórdia
+                Atuação em rotinas laboratoriais de saúde, execução de exames, preparo de amostras e garantia do rigor analítico.
+                Técnico de Laboratório (Laboratório Industrial) Safra 2024
+                Usina Rio Pardo
+                Análises físico-químicas e controle de processos industriais voltados ao acompanhamento de safra.
+                Auxiliar Administrativo Multidisciplinar Jun/2018 – Nov/2022
+                
+
+                </p>
+            <p id="contato">
+                <br><br>
+                <h1>Contato</h1>
+                Tel:(14) 9.9679-5199 e-mail: jeancap.25@gmail.com     
+            </p>
+
+
+        </section>
+   
+
+<script>
+// Seleciona o elemento do link do CSS
+const linkTema = document.getElementById('tema-link');
+// Seleciona o botão que vai disparar a troca (ajuste o ID conforme o seu HTML)
+const botaoAlternar = document.getElementById('btn-alterar-tema');
+
+botaoAlternar.addEventListener('click', () => {
+    // Verifica o arquivo atual e faz a alternância
+    if (linkTema.getAttribute('href') === 'stilo1.css') {
+        linkTema.setAttribute('href', 'stilo2.css');
+    } else {
+        linkTema.setAttribute('href', 'stilo1.css');
+    }
+});
+
+</script>
+</body>
+</html>
